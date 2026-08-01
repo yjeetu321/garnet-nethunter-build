@@ -21,7 +21,7 @@ jobs:
 
       - name: Clone Kernel Source Code
         run: |
-          git clone -b garnet-t-oss --single-branch https://github.com kernel-source
+          git clone -b u-oss --single-branch https://github.com kernel-source
 
       - name: Download Google Clang Compiler
         run: |
